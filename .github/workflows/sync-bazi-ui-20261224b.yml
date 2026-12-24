@@ -1,0 +1,35 @@
+name: sync-bazi-ui-20261224b
+on:
+  push:
+    paths:
+      - '.github/workflows/sync-bazi-ui-20261224b.yml'
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Download and verify
+        run: |
+          curl -fsSL --max-time 90 --retry 2 'https://aka.doubaocdn.com/s/VA8jtu0UNO' -o /tmp/index.new.html
+          echo '7b62d85584d75e18611bb41f8d5ae3be7f35d18a9077dea64653300af9997c82  /tmp/index.new.html' | sha256sum -c -
+      - name: Update main
+        run: |
+          git config user.name 'haoran123-sys'
+          git config user.email 'haoran123-sys@users.noreply.github.com'
+          cp /tmp/index.new.html index.html
+          git add index.html
+          git commit -m '统一四套排盘标题文字风格'
+          git push origin HEAD:main
+      - name: Update gh-pages
+        run: |
+          git fetch origin gh-pages
+          git checkout -B gh-pages origin/gh-pages
+          cp /tmp/index.new.html index.html
+          git add index.html
+          git commit -m '统一四套排盘标题文字风格'
+          git push origin gh-pages
