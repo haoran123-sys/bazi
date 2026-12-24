@@ -1,0 +1,31 @@
+name: Sync site files
+
+on:
+  push:
+    paths:
+      - '.github/workflows/sync-tools.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download, verify and commit
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 3 -o index.html "https://aka.doubaocdn.com/s/6aCZO48Szz"
+          echo "be578882c55133592c6c4d178032ba1500f54e5fe870f76ccaae37e235e9c967  index.html" | sha256sum -c -
+          curl -fsSL --retry 3 -o README.md "https://aka.doubaocdn.com/s/c5vzGIrMZm"
+          echo "23a4020ba1a7c2765237e1b568644d20c22e79e2f9cd8cd593903fca16735f26  README.md" | sha256sum -c -
+          if git diff --quiet -- index.html README.md; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html README.md
+          git commit -m "chore: 更新八字排盘工具至 v2026.12.24（古法校验+界面优化，大运圆盘展示不变）"
+          git push
