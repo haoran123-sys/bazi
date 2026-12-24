@@ -7,7 +7,7 @@
 <meta name="author" content="zhaohaoran">
 <style>
 :root{
-  --ink:#161616; --mid:#4A4A4A; --muted:#8C8C8C;
+  --ink:#161616; --mid:#4A4A4A; --muted:#6F6F6F;
   --line:#E5E5E5; --line2:#CFCFCF; --bg:#fff; --soft:#FAFAFA;
   --serif:"Songti SC","STSong","Source Han Serif SC","Noto Serif SC","SimSun",Georgia,serif;
   --mu:#3E6B4A; --huo:#B3261E; --tu:#A35832; --jin:#7E7563; --shui:#1D4E89;
@@ -19,13 +19,13 @@ body{font:15px/1.5 -apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaH
 header{text-align:center;padding:6px 0 18px}
 h1{font-family:var(--serif);font-weight:500;font-size:26px;line-height:1.35;letter-spacing:5px;text-indent:5px;margin:0}
 h1 span{color:var(--huo)}
-.sub{margin:10px 0 0;font-family:var(--serif);font-weight:400;font-size:11px;color:#9A9A9A;letter-spacing:4px;text-indent:4px}
+.sub{margin:10px 0 0;font-family:var(--serif);font-weight:400;font-size:11px;color:#737373;letter-spacing:4px;text-indent:4px}
 .sec-t .yn{letter-spacing:1px;font-variant-numeric:tabular-nums;color:var(--mid)}
-.sec-t{display:flex;align-items:center;gap:10px;font-size:10.5px;color:#9A9A9A;letter-spacing:3.5px;margin:0 0 10px}
+.sec-t{display:flex;align-items:center;gap:10px;font-size:10.5px;color:#737373;letter-spacing:3.5px;margin:0 0 10px}
 .sec-t:after{content:"";flex:1;height:1px;background:var(--line)}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:8px}
-.field label{display:block;font-size:10.5px;color:#9A9A9A;letter-spacing:1.5px;margin-bottom:5px}
+.field label{display:block;font-size:11px;color:#737373;letter-spacing:1.5px;margin-bottom:5px}
 .field input,.field select{width:100%;height:42px;border:1px solid var(--line2);border-radius:2px;background:#fff;color:var(--ink);font-size:17px;text-align:center;padding:0 6px;font-family:var(--serif);letter-spacing:1px}
 .field input:focus,.field select:focus{outline:none;border-color:var(--ink)}
 .seg.mode{margin-bottom:2px}
@@ -49,12 +49,12 @@ h1 span{color:var(--huo)}
 .pan{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line2);margin:14px 0 12px}
 .pan .col{min-width:0;border-right:1px solid var(--line);padding:8px 4px 10px;text-align:center}
 .pan .col:last-child{border-right:0}
-.pan .h{font-size:10.5px;color:#9A9A9A;letter-spacing:3px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.pan .h{font-size:11px;color:#737373;letter-spacing:3px;padding-bottom:6px;border-bottom:1px solid var(--line)}
 .pan .god{font-size:11px;color:var(--mid);margin:7px 0 3px;letter-spacing:1px}
 .pan .gz{font-family:var(--serif);font-weight:500;font-size:31px;line-height:1.18;letter-spacing:1px}
 .pan .gz .z{margin-top:2px}
 .pan .gz>div{position:relative}
-.pan .gz .tg{position:absolute;left:50%;margin-left:13px;top:-1px;display:flex;flex-direction:column;font-family:var(--serif);font-style:normal;font-size:9.5px;line-height:1.06;color:#8C8C8C;letter-spacing:-.6px;white-space:nowrap}
+.pan .gz .tg{position:absolute;left:50%;margin-left:13px;top:-1px;display:flex;flex-direction:column;font-family:var(--serif);font-style:normal;font-size:9.5px;line-height:1.06;color:#6F6F6F;letter-spacing:-.6px;white-space:nowrap}
 .pan .gz .tg b{font-weight:400}
 .pan .cang{margin-top:8px;display:flex;flex-direction:column;gap:1px;font-size:10.5px;color:var(--mid)}
 .pan .cang i{font-style:normal;color:var(--muted);font-size:9.5px;margin-left:2px}
@@ -64,7 +64,7 @@ h1 span{color:var(--huo)}
 .pan .kong{display:inline-block;border:1px solid var(--ink);border-radius:1px;padding:0 3px;font-size:9.5px;line-height:1.5;margin-top:6px}
 .rel{margin:12px 0 10px;border-top:1px dashed var(--line);padding-top:9px;font-family:var(--serif)}
 .rel .rl{display:grid;grid-template-columns:36px minmax(0,1fr);gap:6px;align-items:baseline;line-height:2}
-.rel .rk{font-family:system-ui,-apple-system,sans-serif;font-size:10px;color:#B5B5B5;letter-spacing:2px}
+.rel .rk{font-family:system-ui,-apple-system,sans-serif;font-size:10px;color:#7C7C7C;letter-spacing:2px}
 .rel .rv{font-size:12.5px;color:var(--ink);letter-spacing:.5px;word-break:break-word}
 .mu{color:var(--mu)}.huo{color:var(--huo)}.tu{color:var(--tu)}.jin{color:var(--jin)}.shui{color:var(--shui)}
 .wx{margin-top:16px;border:1px solid var(--line);padding:10px 12px 12px}
@@ -94,15 +94,19 @@ h1 span{color:var(--huo)}
 .wheel .mu{fill:var(--mu)}.wheel .huo{fill:var(--huo)}.wheel .tu{fill:var(--tu)}
 .wheel .jin{fill:var(--jin)}.wheel .shui{fill:var(--shui)}
 .wheel .wlab{font-size:9.5px;fill:var(--ink)}
-.wlg{display:flex;gap:16px;justify-content:center;font-size:9.5px;color:#9A9A9A;letter-spacing:1px;margin-top:1px}
+.wlg{display:flex;gap:16px;justify-content:center;font-size:9.5px;color:#737373;letter-spacing:1px;margin-top:1px}
 .qy{font-size:12px;color:var(--mid);letter-spacing:.5px;margin-bottom:9px}
 .qy b{font-family:var(--serif);color:var(--ink);font-weight:500}
 .ln{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
 .ln .c{padding:7px 2px 6px;text-align:center;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
 .ln .c .y{font-size:10px;color:var(--muted);font-variant-numeric:tabular-nums;letter-spacing:.3px}
 .ln .c .g{font-family:var(--serif);font-size:15px;font-weight:500;letter-spacing:1px;margin-top:2px}
+.ln .c .gd{font-size:9.5px;color:var(--muted);letter-spacing:.5px;margin-top:1px}
+.ln .c.cur{background:var(--soft);box-shadow:inset 0 0 0 1px var(--ink)}
+.ln .c.cur .y{color:var(--ink);font-weight:600}
+.ln .c.cur .y:after{content:" · 今"}
 @media (min-width:620px){.ln{grid-template-columns:repeat(10,minmax(0,1fr))}}
-.foot{margin-top:22px;padding-top:14px;border-top:1px solid var(--line);font-size:10.5px;color:var(--muted);line-height:1.9;letter-spacing:.4px;text-align:center}
+.foot{margin-top:22px;padding-top:14px;border-top:1px solid var(--line);font-size:11px;color:var(--muted);line-height:1.9;letter-spacing:.4px;text-align:center}
 @media (max-width:400px){
   .pan .gz{font-size:27px}
   .pan .cang{font-size:10px}
@@ -113,18 +117,53 @@ h1 span{color:var(--huo)}
 /* 四维分析 */
 .ana4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line2);border-left:1px solid var(--line)}
 .ana4 .c{min-width:0;padding:11px 14px 12px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
-.ana4 .k{display:block;font-size:9.5px;letter-spacing:3.5px;color:#9A9A9A}
+.ana4 .k{display:block;font-size:9.5px;letter-spacing:3.5px;color:#737373}
 .ana4 .v{display:block;margin-top:6px;font-family:var(--serif);font-size:16px;font-weight:500;letter-spacing:1.5px;color:var(--ink)}
 .ana{display:grid;grid-template-columns:1fr;gap:10px;margin-top:12px}
 .ana .card{border:1px solid var(--line2);padding:13px 14px 13px;background:#fff}
-.ana .lb{font-size:9.5px;letter-spacing:3.5px;color:#9A9A9A}
+.ana .lb{font-size:9.5px;letter-spacing:3.5px;color:#737373}
 .ana .hl{font-family:var(--serif);font-size:15px;font-weight:500;line-height:1.6;color:var(--ink);margin:8px 0 10px;padding-left:9px;border-left:2px solid var(--ink);letter-spacing:1px}
-.ana .tx{font-size:11px;line-height:1.95;color:#5a544e;text-align:justify}
+.ana .tx{font-size:11.5px;line-height:1.95;color:#5a544e;text-align:justify}
 .ana .tx.tl{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);color:var(--ink)}
-.ana .qt{margin-top:9px;padding-top:8px;border-top:1px solid var(--line);font-size:10px;line-height:1.8;color:#8a8177}
-.ana .qt span{margin-left:6px;letter-spacing:1px;color:#b6aca1}
+.ana .qt{margin-top:9px;padding-top:8px;border-top:1px solid var(--line);font-size:10px;line-height:1.8;color:#6b6258}
+.ana .qt span{margin-left:6px;letter-spacing:1px;color:#8a7f73}
 @media (min-width:680px){.ana{grid-template-columns:1fr 1fr;gap:11px}}
 @media (max-width:400px){.ana .hl{font-size:13.5px}.ana .tx{font-size:10.5px}}
+
+/* ===== 界面优化：工具条 / 字号三档 / 内联提示 / 操作栏 / 案例本 ===== */
+.topbar{display:flex;justify-content:center;align-items:center;gap:10px;margin-top:12px;flex-wrap:wrap}
+.mini{height:34px;padding:0 14px;border:1px solid var(--line2);background:#fff;border-radius:2px;font-size:12.5px;color:var(--mid);letter-spacing:1.5px;cursor:pointer;font-family:inherit}
+.mini:active{background:var(--soft)}
+.fsgroup{display:flex;align-items:center;height:34px;border:1px solid var(--line2);border-radius:2px;overflow:hidden}
+.fsgroup span{padding:0 9px;font-size:11.5px;color:var(--muted);letter-spacing:1px}
+.fsgroup button{border:0;border-left:1px solid var(--line2);background:#fff;height:100%;padding:0 11px;font-size:12.5px;color:var(--mid);letter-spacing:1px;cursor:pointer;font-family:inherit}
+.fsgroup button.on{background:var(--ink);color:#fff}
+body.fs-l .wrap{zoom:1.08}
+body.fs-xl .wrap{zoom:1.16}
+.err{margin-top:10px;padding:8px 10px;border:1px solid #E7BDB7;background:#FDF6F5;color:#A32C22;font-size:12.5px;line-height:1.6;border-radius:2px}
+.grid2 .span2{grid-column:1/-1}
+.actbar{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.actbar button{flex:1;min-width:96px;height:38px;border:1px solid var(--line2);background:#fff;border-radius:2px;font-size:12.5px;color:var(--ink);letter-spacing:1px;cursor:pointer;font-family:inherit}
+.actbar button:active{background:var(--soft)}
+.actbar button.pri{border-color:var(--ink)}
+.hist{margin-top:12px;border:1px solid var(--line);padding:0 12px 4px}
+.hist summary{cursor:pointer;list-style:none;padding:10px 0;font-size:12.5px;color:var(--mid);letter-spacing:1px}
+.hist summary::-webkit-details-marker{display:none}
+.hist summary:after{content:"展开 ▾";float:right;color:var(--muted);font-size:11px}
+.hist[open] summary:after{content:"收起 ▴"}
+.hrow{display:flex;gap:8px;align-items:center;border-top:1px dashed var(--line);padding:8px 0}
+.hrow .hm{flex:1;min-width:0;font-size:11.5px;line-height:1.5;color:var(--mid)}
+.hrow .hm b{display:block;color:var(--ink);font-family:var(--serif);font-size:13px;font-weight:500;letter-spacing:1px}
+.hrow button{border:1px solid var(--line2);background:#fff;font-size:11px;padding:4px 8px;border-radius:2px;color:var(--mid);cursor:pointer;font-family:inherit}
+.hempty{font-size:11.5px;color:var(--muted);padding:6px 0 8px}
+.hfoot{display:flex;gap:8px;padding:8px 0 4px;border-top:1px solid var(--line)}
+.hfoot button{flex:1;border:1px solid var(--line2);background:#fff;font-size:11.5px;padding:6px;border-radius:2px;color:var(--mid);cursor:pointer;font-family:inherit}
+.anadet{margin-top:10px}
+.anadet summary{cursor:pointer;list-style:none;font-size:12px;color:var(--mid);letter-spacing:1px;padding:8px 0;text-align:center}
+.anadet summary::-webkit-details-marker{display:none}
+.anadet summary:before{content:"＋ "}
+.anadet[open] summary:before{content:"－ "}
+.anadet .ana{margin-top:2px}
 </style>
 </head>
 <body>
@@ -132,6 +171,10 @@ h1 span{color:var(--huo)}
   <header>
     <h1>浩然四柱<span>八字</span>排盘</h1>
     <p class="sub">节气定月 · 立春换年 · 支藏十神 · 大运流年</p>
+    <div class="topbar">
+      <button class="mini" id="btnNow" type="button">用此刻排盘</button>
+      <div class="fsgroup" id="fsg" role="group" aria-label="字号"><span>字号</span><button data-fs="" class="on" type="button">标准</button><button data-fs="l" type="button">大</button><button data-fs="xl" type="button">特大</button></div>
+    </div>
   </header>
 
   <div class="sec-t">排盘方式</div>
@@ -169,6 +212,11 @@ h1 span{color:var(--huo)}
       <div class="field"><label>出生时（0–23）</label><input type="number" id="bh" value="12" min="0" max="23"></div>
       <div class="field"><label>出生分（0–59）</label><input type="number" id="bmi" value="0" min="0" max="59"></div>
     </div>
+    <div class="grid2" id="pane-lon">
+      <div class="field span2"><label>常用城市（自动填东经）</label><select id="city"><option value="">自定义（不填＝北京时间 120°）</option><option value="116.4">北京 116.4</option><option value="121.5">上海 121.5</option><option value="117.2">天津 117.2</option><option value="106.5">重庆 106.5</option><option value="114.5">石家庄 114.5</option><option value="114.9">张家口 114.9</option><option value="115.5">保定 115.5</option><option value="118.2">唐山 118.2</option><option value="113.3">广州 113.3</option><option value="114.1">深圳 114.1</option><option value="104.1">成都 104.1</option><option value="120.2">杭州 120.2</option><option value="118.8">南京 118.8</option><option value="114.3">武汉 114.3</option><option value="108.9">西安 108.9</option><option value="113.6">郑州 113.6</option><option value="117.0">济南 117.0</option><option value="123.4">沈阳 123.4</option><option value="125.3">长春 125.3</option><option value="126.6">哈尔滨 126.6</option><option value="112.9">长沙 112.9</option><option value="119.3">福州 119.3</option><option value="118.1">厦门 118.1</option><option value="102.7">昆明 102.7</option><option value="106.6">贵阳 106.6</option><option value="108.4">南宁 108.4</option><option value="110.3">海口 110.3</option><option value="103.8">兰州 103.8</option><option value="112.6">太原 112.6</option><option value="117.3">合肥 117.3</option><option value="115.9">南昌 115.9</option><option value="111.7">呼和浩特 111.7</option><option value="87.6">乌鲁木齐 87.6</option><option value="91.1">拉萨 91.1</option><option value="114.2">香港 114.2</option><option value="121.5">台北 121.5</option></select></div>
+      <div class="field"><label>出生地东经（选填 · 真太阳时）</label><input type="number" id="blon" placeholder="留空＝北京时间" min="70" max="140" step="0.1"></div>
+      <div class="field"><label>时制校正</label><div class="hint" id="lonHint" style="margin:0;height:42px;display:flex;align-items:center">留空按北京时间（东经 120°）</div></div>
+    </div>
     <div class="grid2">
       <div class="field"><label>性别</label>
         <div class="seg" id="sex"><button data-v="1" class="on">男命</button><button data-v="0">女命</button></div>
@@ -179,12 +227,24 @@ h1 span{color:var(--huo)}
     </div>
   </div>
   <button class="go" id="run">排 盘</button>
+  <div class="err" id="err" role="alert" hidden></div>
+
+  <div class="actbar" id="actbar" hidden>
+    <button type="button" id="btnCopy" class="pri">复制摘要</button>
+    <button type="button" id="btnImg">存白底图</button>
+    <button type="button" id="btnSave">存入案例本</button>
+  </div>
+  <details class="hist" id="histBox" hidden>
+    <summary>案例本 <span id="histN"></span></summary>
+    <div id="histList"></div>
+    <div class="hfoot"><button type="button" id="histExp">导出全部（txt）</button><button type="button" id="histClear">清空</button></div>
+  </details>
 
   <div id="out"></div>
 
   <div class="foot">
-    起运按「三日折一年、一日折四月、一时辰折十天」，自起运年起每十年一运；流年以立春为岁首。<br>分析口径：强弱以月令（40／45）、通根本气（12）、天干（8–10）与余支计分，分值 -100 至 +100，0 为中和；格局按月令取格、透干者先取，顺逆用依《子平真诠》；调候依《穷通宝鉴》十干十二月用神，验其透藏；形象参考《三命通会》《渊海子平》两气成象与专旺之说。<br>干支关系直接标于盘内干支之侧，如「冲月」即与月柱相冲、「克时」即与时干相克；地支只标相邻两柱。农历输入按 1900–2100 农历表逐日校核（含闰月）；干支直接输入不推起运大运。<br>
-    浩然四柱八字排盘 · 仅供研习参考
+    起运按「三日折一年、一日折四月、一时辰折十天」，自起运年起每十年一运；流年以立春为岁首。<br>分析口径：强弱以月令（40／45）、通根本气（12）、天干（8–10）与余支计分，分值 -100 至 +100，0 为中和；格局按月令取格、透干者先取，顺逆用依《子平真诠》；调候依《穷通宝鉴》十干十二月用神，验其透藏；形象参考《三命通会》《渊海子平》两气成象与专旺之说。<br>干支关系直接标于盘内干支之侧，如「冲月」即与月柱相冲、「克时」即与时干相克；地支只标相邻两柱。农历输入按 1900–2100 农历表逐日校核（含闰月）；干支直接输入不推起运大运。<br>真太阳时＝北京时间＋（东经−120）×4 分＋均时差（近似公式）；当年流年以底色和「· 今」标出。<br>
+    浩然四柱八字排盘 · 仅供研习参考 · v2026.12.24
   </div>
 </div>
 <script>
@@ -533,6 +593,58 @@ function tzIndex(h){
   if (h === 23) return 11;
   return Math.floor((h + 1) / 2);
 }
+/* ===================== 真太阳时（近似） ===================== */
+function dayOfYear(y, m, d){ return Math.round((Date.UTC(y, m - 1, d) - Date.UTC(y, 0, 1)) / 86400000) + 1; }
+function eotMinutes(y, m, d){
+  var N = dayOfYear(y, m, d);
+  var B = 2 * Math.PI * (N - 81) / 364;
+  return 9.87 * Math.sin(2 * B) - 7.53 * Math.cos(B) - 1.5 * Math.sin(B);
+}
+/* 北京时间＋(东经−120)×4 分＋均时差 */
+function trueSolar(y, m, d, hh, mi, lon){
+  var delta = (lon - 120) * 4 + eotMinutes(y, m, d);
+  var dt = new Date(Date.UTC(y, m - 1, d, hh, mi) + Math.round(delta * 60000));
+  return { y: dt.getUTCFullYear(), m: dt.getUTCMonth() + 1, d: dt.getUTCDate(),
+           hh: dt.getUTCHours(), mi: dt.getUTCMinutes(), delta: delta };
+}
+
+/* ===================== 公历 → 农历 ===================== */
+function solarToLunar(y, m, d){
+  var t = Date.UTC(y, m - 1, d), ly = y;
+  if (!LUNAR[ly]) return null;
+  var c = LUNAR[ly][0];
+  if (t < Date.UTC(y, Math.floor(c / 100) - 1, c % 100)) ly = y - 1;
+  var info = LUNAR[ly];
+  if (!info) return null;
+  var cny = Date.UTC(ly, Math.floor(info[0] / 100) - 1, info[0] % 100);
+  var diff = Math.round((t - cny) / 86400000);
+  if (diff < 0) return null;
+  var order = lunarOrder(ly);
+  for (var i = 0; i < order.length; i++){
+    var len = ((info[2] >> i) & 1) ? 30 : 29;
+    if (diff < len) return { y: ly, m: order[i], d: diff + 1 };
+    diff -= len;
+  }
+  return null;
+}
+function lunarText(lu){
+  if (!lu) return '—';
+  var k = ((lu.y - 1984) % 60 + 60) % 60;
+  return GAN[k % 10] + ZHI[k % 12] + '年 ' + (lu.m < 0 ? '闰' : '') + MONTH_CN[Math.abs(lu.m) - 1] + '月' + DAY_CN[lu.d - 1];
+}
+
+/* ===================== 输入校验 ===================== */
+function dateErr(y, m, d, hh, mi){
+  if (!(Math.floor(y) === y && Math.floor(m) === m && Math.floor(d) === d)) return '请填写完整的年月日';
+  if (!(y >= 1900 && y <= 2100)) return '年份限 1900–2100';
+  if (!(m >= 1 && m <= 12)) return '月份须在 1–12 之间';
+  var dim = new Date(Date.UTC(y, m, 0)).getUTCDate();
+  if (!(d >= 1 && d <= dim)) return y + ' 年 ' + m + ' 月只有 ' + dim + ' 天，请检查日期';
+  if (!(Math.floor(hh) === hh && hh >= 0 && hh <= 23)) return '出生时须为 0–23 的整数';
+  if (!(Math.floor(mi) === mi && mi >= 0 && mi <= 59)) return '出生分须为 0–59 的整数';
+  return '';
+}
+
 function daysBetween(y1, m1, d1, y2, m2, d2){
   var a = Date.UTC(y1, m1 - 1, d1) / 86400000;
   var b = Date.UTC(y2, m2 - 1, d2) / 86400000;
@@ -1180,16 +1292,28 @@ function shortOf(c){
 }
 
 function analysisHtml(r){
-  var cells = analyzeAll(r).map(function(c){
+  var all = analyzeAll(r);
+  var cells = all.map(function(c){
     return '<div class="c"><span class="k">' + c.tag.replace('分析', '') + '</span>' +
       '<span class="v">' + shortOf(c) + '</span></div>';
   }).join('');
-  return '<div class="sec-t">四维分析</div><div class="ana4">' + cells + '</div>';
+  var cards = all.map(function(c){
+    var body = (c.lines || []).map(function(x){ return '<p>' + x + '</p>'; }).join('') +
+      (c.tail ? '<p class="tl">' + c.tail + '</p>' : '');
+    var quote = c.quote ? '<div class="qt">' + c.quote + (c.src ? '<span>' + c.src + '</span>' : '') + '</div>' : '';
+    return '<div class="card"><span class="lb">' + c.tag.replace('分析', '') + '</span>' +
+      '<div class="hl">' + c.hl + '</div><div class="tx">' + body + '</div>' + quote + '</div>';
+  }).join('');
+  return '<div class="sec-t">四维分析</div><div class="ana4">' + cells + '</div>' +
+    '<details class="anadet"><summary>展开四维详解</summary><div class="ana">' + cards + '</div></details>';
 }
 
-var OUT, state = {sex:1, zi:1, dyIdx:0, res:null};
+var OUT, state = {sex:1, zi:1, dyIdx:0, res:null, clock:null, adj:null, lon:null, lunar:null};
 
 function $(id){ return document.getElementById(id); }
+
+function showErr(m){ var el = $('err'); if (!el) return; el.textContent = m; el.hidden = false; }
+function clearErr(){ var el = $('err'); if (!el) return; el.hidden = true; el.textContent = ''; }
 
 function wxCls(w){ return WX_CLASS[w]; }
 
@@ -1204,6 +1328,7 @@ function gzHtml(idx, gTags, zTags){
 }
 
 function run(){
+  clearErr();
   if (state.mode === 'z'){
     var idxs = GZP.map(function(ids){
       return gzIndexOf(+$(ids[0]).value, +$(ids[1]).value);
@@ -1214,14 +1339,33 @@ function run(){
   var y, m, d;
   if (state.mode === 'l'){
     var sol = lunarToSolar(+$('ly').value, +$('lm').value, +$('ld').value);
-    if (!sol){ alert('农历日期无法换算，请检查年、月与闰月'); return; }
+    if (!sol){ showErr('农历日期无法换算，请检查年、月与闰月'); return; }
     y = sol[0]; m = sol[1]; d = sol[2];
   } else {
     y = +$('by').value; m = +$('bm').value; d = +$('bd').value;
   }
   var hh = +$('bh').value, mi = +$('bmi').value;
-  if (!(y >= 1900 && y <= 2100)){ alert('年份限 1900–2100'); return; }
-  state.res = baziCompute(y, m, d, hh, mi, !!state.sex, !!state.zi);
+  var e = dateErr(y, m, d, hh, mi);
+  if (e){ showErr(e); return; }
+
+  var lonStr = $('blon').value.trim(), lon = lonStr === '' ? null : +lonStr;
+  if (lon !== null && !(lon >= 70 && lon <= 140)){ showErr('出生地东经请填 70–140 之间的数值，如北京 116.4'); return; }
+
+  state.clock = [y, m, d, hh, mi];
+  state.lon = lon;
+  state.adj = null;
+  var yy = y, mm = m, dd = d, h2 = hh, m2 = mi;
+  if (lon !== null){
+    var ts = trueSolar(y, m, d, hh, mi, lon);
+    state.adj = [ts.y, ts.m, ts.d, ts.hh, ts.mi, Math.round(ts.delta)];
+    yy = ts.y; mm = ts.m; dd = ts.d; h2 = ts.hh; m2 = ts.mi;
+    $('lonHint').textContent = (ts.delta >= 0 ? '+' : '') + Math.round(ts.delta) + ' 分钟（经度差＋均时差）';
+  } else {
+    $('lonHint').textContent = '留空按北京时间（东经 120°）';
+  }
+  state.lunar = solarToLunar(yy, mm, dd);
+
+  state.res = baziCompute(yy, mm, dd, h2, m2, !!state.sex, !!state.zi);
   var ni = nowIdx(state.res);
   state.dyIdx = (ni >= 0 ? ni : 0);
   render();
@@ -1233,6 +1377,8 @@ function render(){
   OUT.innerHTML = metaHtml(r) + panHtml(r) +
     (gzMode ? (dyHtml(r) + analysisHtml(r) + gzNote()) : (dyHtml(r) + lnHtml(r) + analysisHtml(r)));
   bindDy();
+  var ab = $('actbar'); if (ab) ab.hidden = false;
+  renderHist();
 }
 
 function nowIdx(r){
@@ -1250,11 +1396,19 @@ function gzNote(){
 }
 
 function metaHtml(r){
-  var ss = [
+  var ss = [];
+  if (r.mode !== 'gz' && state.clock){
+    var c = state.clock;
+    var gl = c[0] + '-' + pad2(c[1]) + '-' + pad2(c[2]) + ' ' + pad2(c[3]) + ':' + pad2(c[4]);
+    if (state.adj) gl += ' → 真太阳时 ' + pad2(state.adj[3]) + ':' + pad2(state.adj[4]);
+    ss.push(['公历', gl]);
+    ss.push(['农历', state.lunar ? lunarText(state.lunar) : '—']);
+  }
+  ss = ss.concat([
     ['日主', r.dayMaster.gan + '（' + WX_NAME[GAN_WX[GAN.indexOf(r.dayMaster.gan)]] + '）· 月令' + r.dayMaster.stage],
     ['月令', r.pillars[1].gan + r.pillars[1].zhi + '月'],
     ['旬空', r.kongStr]
-  ];
+  ]);
   if (r.mode === 'gz'){
     ss.push(['性别', r.male ? '男命' : '女命']);
   } else {
@@ -1460,11 +1614,13 @@ function dyHtml(r){
 
 function lnHtml(r){
   var d = r.daYun[state.dyIdx];
+  var nowY = new Date().getFullYear();
   var cells = d.flows.map(function(f){
     var g = GAN[f.idx % 10], z = ZHI[f.idx % 12];
-    return '<div class="c"><div class="y">' + f.year + '</div>' +
+    return '<div class="c' + (f.year === nowY ? ' cur' : '') + '"><div class="y">' + f.year + '</div>' +
       '<div class="g"><span class="' + wxCls(GAN_WX[f.idx % 10]) + '">' + g + '</span>' +
-      '<span class="' + wxCls(ZHI_WX[f.idx % 12]) + '">' + z + '</span></div></div>';
+      '<span class="' + wxCls(ZHI_WX[f.idx % 12]) + '">' + z + '</span></div>' +
+      '<div class="gd">' + tenGod(r.dayGan, f.idx % 10) + '</div></div>';
   }).join('');
   return '<div class="sec-t" style="margin:22px 0 10px">流年 <span class="yn">' + d.startYear + '–' + (d.startYear + 9) + '</span></div>' +
     '<div class="ln">' + cells + '</div>';
@@ -1591,9 +1747,185 @@ function setMode(m){
   $('pane-l').style.display = (m === 'l' ? 'block' : 'none');
   $('pane-z').style.display = (m === 'z' ? 'block' : 'none');
   $('pane-hm').style.display = (m === 'z' ? 'none' : 'grid');
+  $('pane-lon').style.display = (m === 'z' ? 'none' : 'grid');
   $('f-zi').style.display = (m === 'z' ? 'none' : 'block');
   if (m === 'l') rebuildLunarMonth();
-  if (typeof OUT !== 'undefined' && OUT) OUT.innerHTML = '';
+  clearErr();
+  if (typeof OUT !== 'undefined' && OUT){
+    if (state.res) run(); else OUT.innerHTML = '';
+  }
+}
+
+
+/* ===================== 界面优化：字号 / 复制 / 存图 / 案例本 ===================== */
+function setFs(v){
+  if (v !== 'l' && v !== 'xl') v = '';
+  document.body.classList.remove('fs-l', 'fs-xl');
+  if (v) document.body.classList.add('fs-' + v);
+  try{ localStorage.setItem('HRBAZI_FS', v); }catch(e){}
+  var bs = $('fsg').querySelectorAll('button');
+  for (var i = 0; i < bs.length; i++) bs[i].className = (bs[i].getAttribute('data-fs') === v ? 'on' : '');
+}
+function fallbackCopy(txt, done){
+  var ta = document.createElement('textarea');
+  ta.value = txt; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;left:-9999px;top:0;opacity:0';
+  document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, txt.length);
+  var ok = false;
+  try{ ok = document.execCommand('copy'); }catch(e){}
+  document.body.removeChild(ta);
+  if (ok) done(); else showErr('复制失败，请手动选择文字复制');
+}
+function copyText(txt, btn){
+  var done = function(){
+    if (!btn) return;
+    var o = btn.textContent; btn.textContent = '已复制';
+    setTimeout(function(){ btn.textContent = o; }, 1500);
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(txt).then(done, function(){ fallbackCopy(txt, done); });
+  } else fallbackCopy(txt, done);
+}
+function downloadText(txt, fn){
+  var blob = new Blob([txt], {type: 'text/plain;charset=utf-8'});
+  var url = URL.createObjectURL(blob);
+  var a = document.createElement('a'); a.href = url; a.download = fn;
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  setTimeout(function(){ URL.revokeObjectURL(url); }, 1000);
+}
+function syncSeg(id, v){
+  var bs = $(id).querySelectorAll('button');
+  for (var i = 0; i < bs.length; i++) bs[i].className = (+bs[i].getAttribute('data-v') === v ? 'on' : '');
+}
+function baziSummary(r){
+  var lines = ['浩然四柱八字排盘'];
+  if (state.clock){
+    var c = state.clock;
+    lines.push('公历 ' + c[0] + '-' + pad2(c[1]) + '-' + pad2(c[2]) + ' ' + pad2(c[3]) + ':' + pad2(c[4]) +
+      (state.adj ? '（真太阳时 ' + pad2(state.adj[3]) + ':' + pad2(state.adj[4]) + '）' : ''));
+    if (state.lunar) lines.push('农历 ' + lunarText(state.lunar));
+  }
+  lines.push('四柱 ' + r.pillars.map(function(x){ return x.gan + x.zhi; }).join(' '));
+  lines.push('十神 ' + r.pillars.map(function(x, i){ return i === 2 ? '日元' : x.god; }).join(' '));
+  lines.push('日主 ' + r.dayMaster.gan + '（' + WX_NAME[GAN_WX[GAN.indexOf(r.dayMaster.gan)]] + '）· 月令' + r.dayMaster.stage + ' · 旬空' + r.kongStr);
+  if (r.qiyun) lines.push('起运 ' + r.qiyun.y + ' 岁 ' + r.qiyun.m + ' 月 ' + r.qiyun.d + ' 天（' + r.qiyun.date + ' 交运）· ' + r.direction);
+  if (state.dyIdx >= 0 && r.daYun && r.daYun[state.dyIdx]){
+    var cur = r.daYun[state.dyIdx];
+    if (cur.startYear) lines.push('当前大运 ' + GAN[cur.idx % 10] + ZHI[cur.idx % 12] + '（' + cur.startYear + '–' + cur.endYear + '，' + cur.age + ' 岁起）');
+  }
+  return lines.join('\n');
+}
+function saveBaziImage(btn){
+  var out = $('out');
+  if (!out || !out.innerHTML){ showErr('请先排盘再存图'); return; }
+  var old = btn ? btn.textContent : '';
+  if (btn) btn.textContent = '生成中…';
+  try{
+    var W = 720;
+    var css = document.querySelector('style').textContent.replace(/:root\s*\{/g, '.wrap{');
+    var box = document.createElement('div');
+    box.style.cssText = 'position:fixed;left:-9999px;top:0;width:' + W + 'px;background:#fff;padding:26px 28px 30px;box-sizing:border-box;';
+    var clone = out.cloneNode(true);
+    var svgs = clone.querySelectorAll('svg');
+    for (var si = 0; si < svgs.length; si++){
+      svgs[si].setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+      svgs[si].setAttribute('width', '344');
+      svgs[si].setAttribute('height', '344');
+    }
+    box.innerHTML = '<style>' + css + '</style><div class="wrap" style="zoom:1;max-width:none;margin:0;padding:0;width:auto">' + clone.innerHTML + '</div>';
+    document.body.appendChild(box);
+    var H = Math.ceil(box.getBoundingClientRect().height);
+    var inner = box.innerHTML;
+    document.body.removeChild(box);
+    var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="' + W + '" height="' + H + '">' +
+      '<foreignObject x="0" y="0" width="100%" height="100%">' +
+      '<div xmlns="http://www.w3.org/1999/xhtml" style="width:' + W + 'px;height:' + H + 'px;background:#fff;padding:26px 28px 30px;box-sizing:border-box;font:15px/1.5 -apple-system,\'PingFang SC\',\'Hiragino Sans GB\',\'Microsoft YaHei\',sans-serif;color:#161616">' +
+      inner + '</div></foreignObject></svg>';
+    var img = new Image();
+    img.onload = function(){
+      try{
+        var sc = 2, cv = document.createElement('canvas');
+        cv.width = W * sc; cv.height = H * sc;
+        var ctx = cv.getContext('2d');
+        ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, cv.width, cv.height);
+        ctx.scale(sc, sc); ctx.drawImage(img, 0, 0, W, H);
+        var url = cv.toDataURL('image/png');
+        var d = new Date();
+        var fn = '浩然八字_' + d.getFullYear() + pad2(d.getMonth() + 1) + pad2(d.getDate()) + '_' + pad2(d.getHours()) + pad2(d.getMinutes()) + '.png';
+        var a = document.createElement('a'); a.href = url; a.download = fn;
+        document.body.appendChild(a); a.click(); document.body.removeChild(a);
+        window.__LAST_IMG = url;
+        if (btn){ btn.textContent = '已存图'; setTimeout(function(){ btn.textContent = old; }, 1500); }
+      }catch(e){ if (btn) btn.textContent = old; showErr('存图失败，可改用系统截图'); }
+    };
+    img.onerror = function(){ if (btn) btn.textContent = old; showErr('存图失败，可改用系统截图'); };
+    img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+  }catch(e){ if (btn) btn.textContent = old; showErr('存图失败，可改用系统截图'); }
+}
+var HIST_KEY = 'HRBAZI_HIST_V1';
+function histGet(){
+  try{ var a = JSON.parse(localStorage.getItem(HIST_KEY) || '[]'); return Object.prototype.toString.call(a) === '[object Array]' ? a : []; }
+  catch(e){ return []; }
+}
+function histPut(a){ try{ localStorage.setItem(HIST_KEY, JSON.stringify(a)); }catch(e){} }
+function snapInputs(){
+  var o = {mode: state.mode, by:$('by').value, bm:$('bm').value, bd:$('bd').value,
+    bh:$('bh').value, bmi:$('bmi').value, blon:$('blon').value,
+    ly:$('ly').value, lm:$('lm').value, ld:$('ld').value, sex:state.sex, zi:state.zi};
+  GZP.forEach(function(ids){ o[ids[0]] = $(ids[0]).value; o[ids[1]] = $(ids[1]).value; });
+  return o;
+}
+function saveCase(){
+  if (!state.res){ showErr('请先排盘'); return; }
+  var arr = histGet(), r = state.res;
+  var dateStr = state.clock
+    ? (state.clock[0] + '-' + pad2(state.clock[1]) + '-' + pad2(state.clock[2]) + ' ' + pad2(state.clock[3]) + ':' + pad2(state.clock[4]))
+    : '干支输入';
+  var rec = {
+    t: Date.now(),
+    title: r.pillars.map(function(x){ return x.gan + x.zhi; }).join(' '),
+    sub: dateStr + ' · ' + (r.male ? '男命' : '女命'),
+    sum: baziSummary(r),
+    inp: snapInputs()
+  };
+  arr.unshift(rec); if (arr.length > 60) arr.length = 60;
+  histPut(arr); renderHist();
+  var btn = $('btnSave'), o = btn.textContent;
+  btn.textContent = '已保存'; setTimeout(function(){ btn.textContent = o; }, 1500);
+}
+function renderHist(){
+  var arr = histGet(), box = $('histBox'), list = $('histList');
+  if (!box) return;
+  $('histN').textContent = arr.length ? '（' + arr.length + '）' : '';
+  if (!arr.length){ box.hidden = true; list.innerHTML = ''; return; }
+  box.hidden = false;
+  list.innerHTML = arr.map(function(x, i){
+    var d = new Date(x.t);
+    return '<div class="hrow"><div class="hm"><b>' + x.title + '</b>' + x.sub + ' · 存于 ' +
+      (d.getMonth() + 1) + '/' + d.getDate() + ' ' + pad2(d.getHours()) + ':' + pad2(d.getMinutes()) + '</div>' +
+      '<button type="button" data-act="load" data-i="' + i + '">载入</button>' +
+      '<button type="button" data-act="del" data-i="' + i + '">删</button></div>';
+  }).join('');
+}
+function loadInputs(inp){
+  if (!inp) return;
+  setMode(inp.mode || 'g');
+  $('by').value = inp.by; $('bm').value = inp.bm; $('bd').value = inp.bd;
+  $('bh').value = inp.bh; $('bmi').value = inp.bmi; $('blon').value = inp.blon || '';
+  if (inp.mode === 'l'){
+    $('ly').value = inp.ly; rebuildLunarMonth();
+    $('lm').value = inp.lm; rebuildLunarDay(); $('ld').value = inp.ld; updateLunarHint();
+  }
+  if (inp.mode === 'z'){
+    GZP.forEach(function(ids){
+      $(ids[0]).value = inp[ids[0]];
+      rebuildZhi(ids[1], +inp[ids[0]], null);
+      $(ids[1]).value = inp[ids[1]];
+    });
+  }
+  state.sex = +inp.sex; state.zi = +inp.zi;
+  syncSeg('sex', state.sex); syncSeg('zi', state.zi);
+  clearErr();
+  run();
 }
 
 (function init(){
@@ -1633,6 +1965,62 @@ function setMode(m){
   $('ly').addEventListener('input', rebuildLunarMonth);
   $('lm').addEventListener('change', rebuildLunarDay);
   $('ld').addEventListener('change', updateLunarHint);
+
+  var fsBtns = $('fsg').querySelectorAll('button');
+  for (var f = 0; f < fsBtns.length; f++){
+    fsBtns[f].addEventListener('click', function(){ setFs(this.getAttribute('data-fs')); });
+  }
+  var savedFs = '';
+  try{ savedFs = localStorage.getItem('HRBAZI_FS') || ''; }catch(e){}
+  setFs(savedFs);
+
+  $('btnNow').addEventListener('click', function(){
+    var d = new Date();
+    $('by').value = d.getFullYear(); $('bm').value = d.getMonth() + 1; $('bd').value = d.getDate();
+    $('bh').value = d.getHours(); $('bmi').value = d.getMinutes();
+    setMode('g');
+    if (!state.res) run();
+  });
+
+  $('city').addEventListener('change', function(){
+    $('blon').value = this.value;
+    if (state.res && state.mode !== 'z') run();
+  });
+  $('blon').addEventListener('input', function(){ $('city').value = ''; });
+
+  $('btnCopy').addEventListener('click', function(){
+    if (!state.res){ showErr('请先排盘'); return; }
+    copyText(baziSummary(state.res), this);
+  });
+  $('btnImg').addEventListener('click', function(){ saveBaziImage(this); });
+  $('btnSave').addEventListener('click', saveCase);
+  $('histList').addEventListener('click', function(e){
+    var b = e.target && e.target.closest ? e.target.closest('button') : null;
+    if (!b) return;
+    var i = +b.getAttribute('data-i'), arr = histGet(), rec = arr[i];
+    if (!rec) return;
+    if (b.getAttribute('data-act') === 'del'){ arr.splice(i, 1); histPut(arr); renderHist(); return; }
+    if (b.getAttribute('data-act') === 'load') loadInputs(rec.inp);
+  });
+  $('histExp').addEventListener('click', function(){
+    var arr = histGet();
+    if (!arr.length){ showErr('案例本还是空的'); return; }
+    var txt = arr.map(function(x, i){
+      return '【' + (i + 1) + '】' + x.title + '　' + x.sub + '\n' + (x.sum || '') + '\n';
+    }).join('\n');
+    var d = new Date();
+    downloadText(txt, '浩然八字案例本_' + d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate()) + '.txt');
+  });
+  var clearArm = false;
+  $('histClear').addEventListener('click', function(){
+    if (!clearArm){
+      clearArm = true; this.textContent = '再点一次确认清空';
+      var self = this;
+      setTimeout(function(){ clearArm = false; self.textContent = '清空'; }, 2500);
+      return;
+    }
+    histPut([]); renderHist(); clearArm = false; this.textContent = '清空';
+  });
 
   var now = new Date();
   $('by').value = now.getFullYear();
